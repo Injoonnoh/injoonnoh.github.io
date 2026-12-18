@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="$description">
+  <meta name="author" content="$name">
+  $canonical
+  <title>$name | $school</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='5' fill='%238b1938'/%3E%3Ctext x='24' y='34' font-size='28' font-family='sans-serif' text-anchor='middle' fill='white'%3EIN%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script>try{if(localStorage.getItem("ijn-color")==="dark")document.documentElement.dataset.theme="dark"}catch{}</script>
+</head>
+<body id="top">
+  <a class="skip" href="#about">Skip to content</a>
+  <header class="top">
+    <div class="bar wrap">
+      <a class="brand" href="#top">$name</a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-items" id="navigation">
+          <li><a href="#about" aria-current="location">About</a></li>
+          <li><a href="#papers">Papers</a></li>
+          $section_links
+          <li><a href="$cv" class="cv-link" title="Curriculum Vitae (PDF)" target="_blank" rel="noopener" aria-label="Curriculum vitae (PDF)">CV</a></li>
+        </ul>
+        <div class="tools" hidden>
+          <button type="button" id="theme" aria-label="Switch to dark mode">
+            <svg class="moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 14.1A9.15 9.15 0 0 1 9.9 3.2a9.12 9.12 0 1 0 10.9 10.9Z"/></svg>
+            <svg class="sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.95 4.95l1.42 1.42m11.26 11.26 1.42 1.42m-14.1 0 1.42-1.42M17.63 6.37l1.42-1.42"/></svg>
+          </button>
+          <button type="button" class="menu" aria-expanded="false" aria-controls="navigation" aria-label="Open menu">
+            <svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <div class="layout wrap">
+    <aside class="profile" aria-label="Profile and contact information">
+      <img class="portrait" src="$photo" fetchpriority="high" alt="$alt">
+      <div class="person">
+        <h1>$name$korean</h1>
+        <p class="role">$role</p>
+        <a class="school" href="$school_url" target="_blank" rel="noopener">$school</a>
+        <div class="contact">
+          <a href="mailto:$email">
+            <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>$email
+          </a>
+          <a href="$cv" class="cv-link" title="Curriculum Vitae (PDF)" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" fill="none" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 2.5h9l5 5v14H5zM14 3v5h4.5M8.5 12h7M8.5 16h5"/></svg>Curriculum Vitae
+          </a>
+          $scholar_link
+          $orcid_link
+          $linkedin_link
+        </div>
+      </div>
+    </aside>
+    <main>
+      <section id="about" aria-labelledby="bio-heading">
+        <h2 id="bio-heading">About</h2>
+        $bio
+      </section>
+
+      <section id="papers" aria-labelledby="pub-heading">
+        <div class="pub-heading-line">
+          <h2 id="pub-heading">Publications</h2>
+          $author_key
+        </div>
+        $published
+      </section>
+
+      $working
+
+      $teaching
+
+      $awards
+
+      $industry
+
+      <footer><span>© $copyright_year $name</span><a href="#top">Back to top</a></footer>
+    </main>
+  </div>
+  <script src="site.js"></script>
+</body>
+</html>
