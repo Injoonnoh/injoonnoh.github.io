@@ -1,0 +1,279 @@
+{
+  "papers": [
+    {
+      "title": "Promoting Generics: Effects on Pharmaceutical Quality",
+      "stage": "published",
+      "authors": [
+        {
+          "name": "Hessam Bavafa",
+          "corresponding": true
+        },
+        {
+          "name": "Christian C. Blanco",
+          "corresponding": false
+        },
+        {
+          "name": "In Joon Noh",
+          "corresponding": true
+        }
+      ],
+      "journal": "Management Science",
+      "year": "2026",
+      "doi": "10.1287/mnsc.2022.03711",
+      "summary": "We compare generic drugs approved before and after the 2012 Generic Drug User Fee Amendments. Drugs approved after the reform had higher recall rates. A decline in inspections of manufacturing plants before approval helps explain the difference."
+    },
+    {
+      "title": "Learning in Recovery from Disruption: Empirical Evidence from the U.S. Drug Shortages",
+      "stage": "published",
+      "authors": [
+        {
+          "name": "Hyun Seok (Huck) Lee",
+          "corresponding": false
+        },
+        {
+          "name": "Junghee Lee",
+          "corresponding": false
+        },
+        {
+          "name": "In Joon Noh",
+          "corresponding": true
+        },
+        {
+          "name": "Bradley R. Staats",
+          "corresponding": true
+        }
+      ],
+      "journal": "Management Science",
+      "year": "2026",
+      "doi": "10.1287/mnsc.2024.08337",
+      "summary": "How much does a plant learn from resolving a drug shortage? We trace 4,741 shortages to 136 plants and find that plants recover faster when they have dealt with a wider variety of shortages. Much of that learning stays at the plant where it occurred."
+    },
+    {
+      "title": "Are All Generic Drugs Created Equal? An Empirical Analysis of Generic Drug Manufacturing Location and Serious Drug Adverse Events",
+      "stage": "published",
+      "authors": [
+        {
+          "name": "In Joon Noh",
+          "corresponding": false
+        },
+        {
+          "name": "John Gray",
+          "corresponding": true
+        },
+        {
+          "name": "George Ball",
+          "corresponding": false
+        },
+        {
+          "name": "Zachary Wright",
+          "corresponding": false
+        },
+        {
+          "name": "Hyunwoo Park",
+          "corresponding": false
+        }
+      ],
+      "journal": "Production and Operations Management",
+      "year": "2025",
+      "doi": "10.1177/10591478251319691",
+      "summary": "We link FDA adverse event reports to the plants that made the drugs. In our sample, generic drugs made in India were associated with more reports of serious adverse events than equivalent generics made in the United States.",
+      "volume": "34",
+      "issue": "9",
+      "pages": "2601–2617"
+    },
+    {
+      "title": "Evaluating Quality Reward and Other Interventions to Mitigate US Drug Shortages",
+      "stage": "published",
+      "authors": [
+        {
+          "name": "Sergey Naumov",
+          "corresponding": false
+        },
+        {
+          "name": "In Joon Noh",
+          "corresponding": true
+        },
+        {
+          "name": "Hui Zhao",
+          "corresponding": true
+        }
+      ],
+      "journal": "Journal of Operations Management",
+      "year": "2025",
+      "doi": "10.1002/joom.1334",
+      "summary": "We model three ways to address shortages of generic drugs in the United States. Rewarding manufacturers for quality can reduce shortages over a longer period than speeding up approvals or encouraging firms to produce more. We also examine how to limit the risk of concentrating supply among too few firms.",
+      "volume": "71",
+      "issue": "3",
+      "pages": "335–372"
+    },
+    {
+      "title": "Understanding the Choice of Online Resale Channel for Used Electronics",
+      "stage": "published",
+      "authors": [
+        {
+          "name": "Gökçe Esenduran",
+          "corresponding": true
+        },
+        {
+          "name": "James A. Hill",
+          "corresponding": false
+        },
+        {
+          "name": "In Joon Noh",
+          "corresponding": false
+        }
+      ],
+      "journal": "Production and Operations Management",
+      "year": "2020",
+      "doi": "10.1111/poms.13149",
+      "summary": "When people sell a used device, what leads them to choose a manufacturer’s trade-in program, an independent buyer, or an online marketplace? We study how sellers weigh the features of these three options.",
+      "volume": "29",
+      "issue": "5",
+      "pages": "1188–1211"
+    },
+    {
+      "title": "A Review of Production and Operations Management Research on Outsourcing in Supply Chains: Implications for the Theory of the Firm",
+      "stage": "published",
+      "authors": [
+        {
+          "name": "Andy A. Tsay",
+          "corresponding": true
+        },
+        {
+          "name": "John V. Gray",
+          "corresponding": false
+        },
+        {
+          "name": "In Joon Noh",
+          "corresponding": false
+        },
+        {
+          "name": "Joseph T. Mahoney",
+          "corresponding": false
+        }
+      ],
+      "journal": "Production and Operations Management",
+      "year": "2018",
+      "doi": "10.1111/poms.12855",
+      "summary": "We review operations management research on outsourcing from 2000 to 2016. We examine how this research helps explain which activities firms keep in-house and which they entrust to suppliers.",
+      "volume": "27",
+      "issue": "7",
+      "pages": "1177–1220"
+    },
+    {
+      "title": "Cost Benefits from Standardization of the Packaging Glass Bottles",
+      "stage": "published",
+      "authors": [
+        {
+          "name": "Young Dae Ko",
+          "corresponding": false
+        },
+        {
+          "name": "Injoon Noh",
+          "corresponding": false
+        },
+        {
+          "name": "Hark Hwang",
+          "corresponding": true
+        }
+      ],
+      "journal": "Computers & Industrial Engineering",
+      "year": "2012",
+      "doi": "10.1016/j.cie.2011.11.026",
+      "summary": "We model what happens when two competing brewers adopt the same reusable glass bottle. Either brewer can then refill a returned bottle, reducing the need to sort and exchange empties and allowing the firms to pool inventory.",
+      "volume": "62",
+      "issue": "3",
+      "pages": "693–702"
+    },
+    {
+      "title": "Does Legalizing Marijuana Increase Toxic Waste? Evidence from Manufacturing Facilities in the United States",
+      "stage": "working",
+      "authors": [
+        {
+          "name": "S. Dhanorkar",
+          "corresponding": false
+        },
+        {
+          "name": "S. Muthulingam",
+          "corresponding": false
+        }
+      ],
+      "status": "Minor revision at",
+      "journal": "Production and Operations Management"
+    },
+    {
+      "title": "Preannounced Regulatory Inspections: FDA Oversight and Drug Quality Risk",
+      "stage": "working",
+      "authors": [
+        {
+          "name": "Z. Wright",
+          "corresponding": false
+        },
+        {
+          "name": "J. V. Gray",
+          "corresponding": false
+        },
+        {
+          "name": "G. P. Ball",
+          "corresponding": false
+        }
+      ],
+      "status": "Major revision at",
+      "journal": "Production and Operations Management"
+    },
+    {
+      "title": "Variations in Patient Outcomes Across Generic Drug Manufacturers",
+      "stage": "working",
+      "authors": [
+        {
+          "name": "X. Liang",
+          "corresponding": false
+        },
+        {
+          "name": "J. Li",
+          "corresponding": false
+        },
+        {
+          "name": "R. Anupindi",
+          "corresponding": false
+        },
+        {
+          "name": "others",
+          "corresponding": false
+        }
+      ],
+      "status": "Under third-round review at",
+      "journal": "JAMA"
+    },
+    {
+      "title": "Do Drug Shortages Affect Drug Quality? An Empirical Analysis",
+      "stage": "working",
+      "authors": [
+        {
+          "name": "A. Zhuang",
+          "corresponding": false
+        },
+        {
+          "name": "S. Dhanorkar",
+          "corresponding": false
+        },
+        {
+          "name": "H. Zhao",
+          "corresponding": false
+        }
+      ],
+      "status": "Under revision for resubmission"
+    },
+    {
+      "title": "Does the Focus on Workplace Safety Affect Environmental Performance?",
+      "stage": "working",
+      "authors": [
+        {
+          "name": "S. Muthulingam",
+          "corresponding": false
+        }
+      ],
+      "status": "Under revision for resubmission"
+    }
+  ]
+}

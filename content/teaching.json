@@ -1,0 +1,19 @@
+{
+  "courses": [
+    {
+      "title": "Introduction to Operations Management",
+      "detail": "Korea University Business School",
+      "date": "BUSS 211"
+    },
+    {
+      "title": "Strategic Procurement",
+      "detail": "Pennsylvania State University, Smeal College of Business",
+      "date": "SCM 406"
+    },
+    {
+      "title": "Introduction to Operations Management",
+      "detail": "The Ohio State University, Fisher College of Business",
+      "date": "BUSMGT 3230"
+    }
+  ]
+}

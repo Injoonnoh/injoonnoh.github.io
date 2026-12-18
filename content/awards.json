@@ -1,0 +1,36 @@
+{
+  "awards": [
+    {
+      "title": "SK Distinguished Research Award",
+      "detail": "Korea University",
+      "date": "2024, 2025, 2026"
+    },
+    {
+      "title": "Excellence in Teaching Award",
+      "detail": "Korea University, Operations Management",
+      "date": "2025, 2026"
+    },
+    {
+      "title": "Best Reviewer Award",
+      "detail": "Production and Operations Management",
+      "date": "2024"
+    },
+    {
+      "title": "Elwood S. Buffa Doctoral Dissertation Award, Runner-up",
+      "detail": "Decision Sciences Institute",
+      "date": "2021"
+    }
+  ],
+  "grants": [
+    {
+      "title": "Broad Agency Announcement Grant",
+      "detail": "U.S. Food and Drug Administration, Co-investigator",
+      "date": "2019–2021"
+    },
+    {
+      "title": "Quality Scorecard Grant",
+      "detail": "U.S. Food and Drug Administration, Co-investigator",
+      "date": "2018–2020"
+    }
+  ]
+}
