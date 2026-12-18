@@ -1,5 +1,6 @@
 """Build the academic homepage using the Python standard library."""
 import json
+from base64 import b64encode
 import os
 import re
 import shutil
@@ -41,7 +42,7 @@ def link(href, label, extra=""):
     return f'<a href="{href}" target="_blank" rel="noopener"{extra}>{label}</a>'
 
 
-def copy_media(root, dest, selected, extensions):
+def media_url(root, dest, selected, extensions, *, embed=False):
     path = unquote(selected).removeprefix("/").removeprefix("assets/")
     relative = Path(path)
     if relative.is_absolute() or any(part.startswith(".") for part in relative.parts):
@@ -51,6 +52,13 @@ def copy_media(root, dest, selected, extensions):
             or not source.resolve().is_relative_to((root / "media").resolve())
             or any(p.is_symlink() for p in [source, *source.parents] if p.is_relative_to(root))):
         raise ValueError(f"Select an existing media file of the correct type for {selected!r}.")
+    if embed:
+        # Keep the public preview in the page, without a separate portrait URL.
+        format_name = relative.suffix.lower().lstrip(".")
+        if format_name == "jpg":
+            format_name = "jpeg"
+        payload = b64encode(source.read_bytes()).decode("ascii")
+        return f"data:image/{format_name};base64,{payload}"
     target = dest / "assets" / relative
     target.parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(source, target)
@@ -63,9 +71,9 @@ def profile_fields(profile, root, dest):
     fields["school_url"] = url(value(profile, "school_url"))
     korean = field(profile, "korean")
     fields["korean"] = f' <span class="korean" lang="ko">{korean}</span>' if korean else ""
-    fields["cv"] = copy_media(root, dest, value(profile, "cv"), {".pdf"})
-    fields["photo"] = copy_media(root, dest, value(profile, "photo"),
-                                 {".png", ".jpg", ".jpeg", ".webp"})
+    fields["cv"] = media_url(root, dest, value(profile, "cv"), {".pdf"})
+    fields["photo"] = media_url(root, dest, value(profile, "photo"),
+                                {".png", ".jpg", ".jpeg", ".webp"}, embed=True)
     paragraphs = re.split(r"\r?\n\s*\r?\n", field(profile, "bio", True))
     school = fields["school"]
     paragraphs[0] = paragraphs[0].replace(school, link(fields["school_url"], school), 1)
