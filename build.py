@@ -77,6 +77,11 @@ def profile_fields(profile, root, dest):
     paragraphs = re.split(r"\r?\n\s*\r?\n", field(profile, "bio", True))
     school = fields["school"]
     paragraphs[0] = paragraphs[0].replace(school, link(fields["school_url"], school), 1)
+    # Keep the invitation editable as plain text in Pages CMS.
+    audience = "prospective graduate students"
+    paragraphs[-1] = paragraphs[-1].replace(
+        audience, f'<strong style="color:var(--link)">{audience}</strong>', 1
+    )
     fields["bio"] = "\n        ".join(f"<p>{p}</p>" for p in paragraphs if p.strip())
     for key in ("scholar", "orcid", "linkedin"):
         href = value(profile, key)
