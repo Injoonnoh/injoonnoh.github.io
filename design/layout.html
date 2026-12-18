@@ -37,7 +37,9 @@
   </header>
   <div class="layout wrap">
     <aside class="profile" aria-label="Profile and contact information">
-      <img class="portrait" src="$photo" fetchpriority="high" alt="$alt">
+      <img class="portrait" src="$photo" alt="$alt" draggable="false"
+           oncontextmenu="return false" ondragstart="return false"
+           style="-webkit-touch-callout:none;-webkit-user-drag:none;-webkit-user-select:none;user-select:none">
       <div class="person">
         <h1>$name$korean</h1>
         <p class="role">$role</p>
