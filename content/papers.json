@@ -18,9 +18,9 @@
         }
       ],
       "journal": "Management Science",
-      "year": "2026",
       "doi": "10.1287/mnsc.2022.03711",
-      "summary": "We compare generic drugs approved before and after the 2012 Generic Drug User Fee Amendments. Drugs approved after the reform had higher recall rates. A decline in inspections of manufacturing plants before approval helps explain the difference."
+      "year": "2026",
+      "summary": "We compare generic drugs approved before and after the 2012 Generic Drug User Fee Amendments. Drugs approved after the reform had higher recall rates. A decline in inspections of manufacturing plants before approval helps explain the difference. GDUFA can still improve social welfare, but the estimated gains are smaller once we account for recall costs."
     },
     {
       "title": "Learning in Recovery from Disruption: Empirical Evidence from the U.S. Drug Shortages",
@@ -44,8 +44,8 @@
         }
       ],
       "journal": "Management Science",
-      "year": "2026",
       "doi": "10.1287/mnsc.2024.08337",
+      "year": "2026",
       "summary": "How much does a plant learn from resolving a drug shortage? We trace 4,741 shortages to 136 plants and find that plants recover faster when they have dealt with a wider variety of shortages. Much of that learning stays at the plant where it occurred."
     },
     {
@@ -74,12 +74,12 @@
         }
       ],
       "journal": "Production and Operations Management",
-      "year": "2025",
       "doi": "10.1177/10591478251319691",
-      "summary": "We link FDA adverse event reports to the plants that made the drugs. In our sample, generic drugs made in India were associated with more reports of serious adverse events than equivalent generics made in the United States.",
+      "year": "2025",
       "volume": "34",
       "issue": "9",
-      "pages": "2601–2617"
+      "pages": "2601–2617",
+      "summary": "We link FDA adverse event reports to the plants that made the drugs. In our sample, generic drugs made in India were associated with more reports of serious adverse events than equivalent generics made in the United States."
     },
     {
       "title": "Evaluating Quality Reward and Other Interventions to Mitigate US Drug Shortages",
@@ -99,12 +99,12 @@
         }
       ],
       "journal": "Journal of Operations Management",
-      "year": "2025",
       "doi": "10.1002/joom.1334",
-      "summary": "We model three ways to address shortages of generic drugs in the United States. Rewarding manufacturers for quality can reduce shortages over a longer period than speeding up approvals or encouraging firms to produce more. We also examine how to limit the risk of concentrating supply among too few firms.",
+      "year": "2025",
       "volume": "71",
       "issue": "3",
-      "pages": "335–372"
+      "pages": "335–372",
+      "summary": "We model three ways to address shortages of generic drugs in the United States. Rewarding manufacturers for quality can reduce shortages over a longer period than speeding up approvals or encouraging firms to produce more. We also examine how to limit the risk of concentrating supply among too few firms."
     },
     {
       "title": "Understanding the Choice of Online Resale Channel for Used Electronics",
@@ -124,12 +124,12 @@
         }
       ],
       "journal": "Production and Operations Management",
-      "year": "2020",
       "doi": "10.1111/poms.13149",
-      "summary": "When people sell a used device, what leads them to choose a manufacturer’s trade-in program, an independent buyer, or an online marketplace? We study how sellers weigh the features of these three options.",
+      "year": "2020",
       "volume": "29",
       "issue": "5",
-      "pages": "1188–1211"
+      "pages": "1188–1211",
+      "summary": "When people sell a used device, what leads them to choose a manufacturer’s trade-in program, an independent buyer, or an online marketplace? We study how sellers weigh the features of these three options."
     },
     {
       "title": "A Review of Production and Operations Management Research on Outsourcing in Supply Chains: Implications for the Theory of the Firm",
@@ -153,12 +153,12 @@
         }
       ],
       "journal": "Production and Operations Management",
-      "year": "2018",
       "doi": "10.1111/poms.12855",
-      "summary": "We review operations management research on outsourcing from 2000 to 2016. We examine how this research helps explain which activities firms keep in-house and which they entrust to suppliers.",
+      "year": "2018",
       "volume": "27",
       "issue": "7",
-      "pages": "1177–1220"
+      "pages": "1177–1220",
+      "summary": "We review operations management research on outsourcing from 2000 to 2016. We examine how this research helps explain which activities firms keep in-house and which they entrust to suppliers."
     },
     {
       "title": "Cost Benefits from Standardization of the Packaging Glass Bottles",
@@ -178,12 +178,12 @@
         }
       ],
       "journal": "Computers & Industrial Engineering",
-      "year": "2012",
       "doi": "10.1016/j.cie.2011.11.026",
-      "summary": "We model what happens when two competing brewers adopt the same reusable glass bottle. Either brewer can then refill a returned bottle, reducing the need to sort and exchange empties and allowing the firms to pool inventory.",
+      "year": "2012",
       "volume": "62",
       "issue": "3",
-      "pages": "693–702"
+      "pages": "693–702",
+      "summary": "We model what happens when two competing brewers adopt the same reusable glass bottle. Either brewer can then refill a returned bottle, reducing the need to sort and exchange empties and allowing the firms to pool inventory."
     },
     {
       "title": "Does Legalizing Marijuana Increase Toxic Waste? Evidence from Manufacturing Facilities in the United States",
