@@ -1,0 +1,158 @@
+media:
+  input: media
+  output: /assets
+  extensions: [pdf, png, jpg, jpeg, webp]
+  rename: safe
+
+content:
+  - name: profile
+    label: Profile and CV
+    type: file
+    path: content/profile.json
+    operations: false
+    fields:
+      - name: bio
+        type: text
+        label: About
+        description: Leave a blank line between paragraphs. The first mention of your school in the opening paragraph links to your faculty page.
+        required: true
+      - name: cv
+        type: file
+        label: Curriculum vitae
+        description: Upload a public PDF with a new filename and select it. Saving updates both CV links.
+        required: true
+        options:
+          extensions: [pdf]
+      - name: photo
+        type: image
+        label: Portrait
+        required: true
+        options:
+          extensions: [png, jpg, jpeg, webp]
+      - {name: alt, label: Portrait description, type: string, required: true}
+      - {name: name, label: Full name, type: string, required: true}
+      - {name: korean, label: Korean name, type: string}
+      - {name: role, label: Academic title, type: string, required: true}
+      - {name: school, label: School, type: string, required: true}
+      - {name: school_url, label: Faculty page URL, type: string, required: true}
+      - {name: email, label: Public email address, type: string, required: true}
+      - {name: scholar, label: Google Scholar URL, type: string}
+      - {name: orcid, label: ORCID URL, type: string}
+      - {name: linkedin, label: LinkedIn URL, type: string}
+      - {name: description, label: Short description for search engines, type: text, required: true}
+
+  - name: papers
+    label: Papers
+    type: file
+    path: content/papers.json
+    operations: false
+    fields:
+      - name: papers
+        label: Publications and working papers
+        type: object
+        description: Expand a title to edit it. Papers appear in list order within each section.
+        list:
+          min: 1
+          collapsible:
+            collapsed: true
+            summary: '{title}'
+        fields:
+          - name: title
+            type: string
+            label: Paper title
+            required: true
+          - name: stage
+            label: Section
+            type: select
+            required: true
+            default: working
+            options:
+              values:
+                - {value: published, label: Publications}
+                - {value: working, label: Working Papers}
+          - name: authors
+            label: Authors in order
+            type: object
+            description: For working papers list only coauthors. For publications include yourself in the published order. Check each corresponding author to add an asterisk.
+            list:
+              collapsible:
+                collapsed: false
+                summary: '{name}'
+            fields:
+              - {name: name, label: Author name, type: string, required: true}
+              - {name: corresponding, label: Corresponding author, type: boolean, default: false}
+          - name: status
+            label: Review status for a working paper
+            type: string
+            description: For example, enter Minor revision at and put the journal name in the next field. This line disappears on publication.
+          - {name: journal, label: Journal, type: string}
+          - name: doi
+            type: string
+            label: DOI for a publication
+            description: Paste the full https://doi.org/ link or just the DOI beginning with 10.
+          - {name: year, label: Publication year, type: string}
+          - {name: volume, label: Volume, type: string}
+          - {name: issue, label: Issue, type: string}
+          - {name: pages, label: Page range or article number, type: string}
+          - name: summary
+            type: text
+            label: Summary
+            description: Leave blank to hide the Summary button.
+
+  - name: teaching
+    label: Teaching
+    type: file
+    path: content/teaching.json
+    operations: false
+    fields:
+      - name: courses
+        label: Courses
+        type: object
+        list:
+          collapsible: {collapsed: true, summary: '{title} · {date}'}
+        fields:
+          - {name: title, label: Course name, type: string, required: true}
+          - {name: detail, label: School, type: string}
+          - {name: date, label: Course number, type: string}
+
+  - name: awards
+    label: Awards and grants
+    type: file
+    path: content/awards.json
+    operations: false
+    fields:
+      - name: awards
+        label: Selected awards
+        type: object
+        list:
+          collapsible: {collapsed: true, summary: '{title}'}
+        fields:
+          - {name: title, label: Award, type: string, required: true}
+          - {name: detail, label: Institution or journal, type: string}
+          - {name: date, label: Years, type: string}
+      - name: grants
+        label: Research grants
+        type: object
+        list:
+          collapsible: {collapsed: true, summary: '{title}'}
+        fields:
+          - {name: title, label: Grant title, type: string, required: true}
+          - {name: detail, label: Funding agency and role, type: string}
+          - {name: date, label: Years, type: string}
+
+  - name: industry
+    label: Industry experience
+    type: file
+    path: content/industry.json
+    operations: false
+    fields:
+      - name: jobs
+        label: Positions
+        type: object
+        list:
+          collapsible: {collapsed: true, summary: '{title}'}
+        fields:
+          - {name: title, label: Employer, type: string, required: true}
+          - {name: detail, label: Position and division, type: string}
+          - {name: date, label: Dates, type: string}
+      - {name: notes, type: text, label: Responsibilities}
